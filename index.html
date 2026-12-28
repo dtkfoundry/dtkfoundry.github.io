@@ -3,151 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DTK Foundry: dependable data tools for the web</title>
-<meta name="description" content="DTK Foundry builds dependable data tools: Apify actors for keyword data, competitor ads, company job listings, AI web extraction and bank statements, and spreadsheet templates on Etsy.">
-<meta name="theme-color" content="#0b0b12">
+<title>DTK Foundry: search volume, job and ad data for AI and code</title>
+<meta name="description" content="11 pay-per-use data tools on Apify: Google search volume, company job listings, competitor ads, documents and more. Run them from Claude, n8n or your own code.">
 <link rel="canonical" href="https://dtkfoundry.com/">
-<link rel="icon" type="image/png" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#0b0b12">
+<meta property="og:site_name" content="DTK Foundry">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DTK Foundry: search volume, job and ad data for AI and code">
+<meta property="og:description" content="11 pay-per-use data tools on Apify: Google search volume, company job listings, competitor ads, documents and more. Run them from Claude, n8n or your own code.">
+<meta property="og:url" content="https://dtkfoundry.com/">
+<meta property="og:image" content="https://dtkfoundry.com/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="./favicon-32.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="preload" href="./fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="img/logo-mark.png" alt="" width="32" height="32"><span>DTK Foundry</span></a>
-    <nav class="site-nav"><a href="./#tools">Tools</a><a href="pricing.html">Pricing</a><a href="support.html">Support</a><a href="https://www.etsy.com/shop/DTKFoundry">Etsy shop</a></nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Data tools</span>
-    <h1>Data tools that <span class="grad-text">just work.</span></h1>
-    <p class="lead">Scrapers and APIs on Apify. Each one is tested against
-    hundreds of real requests before it goes live and explains its results in plain English.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="https://apify.com/dtkfoundry">Browse actors on Apify
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn btn-ghost" href="#templates">See the spreadsheet templates</a>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><strong>Tested on real traffic</strong><span>Hundreds of live requests before launch, not a demo that works once.</span></div>
-      <div class="pillar"><strong>Narrowest access</strong><span>Each tool asks only for what it needs. Your documents stay yours.</span></div>
-      <div class="pillar"><strong>Pay for results</strong><span>Paid actors charge only for results that arrive.</span></div>
-    </div>
-  </div>
-</section>
-
+<header><div class="w"><a class="brand" href="./"><img src="./img/logo-mark.png" alt="" width="32" height="32">DTK Foundry</a><nav aria-label="Main"><a href="#tools">Tools</a><a href="#connect">Connect</a><a href="#pricing">Pricing</a><a href="./google-search-volume-without-google-ads.html">Guide</a><a href="./support.html">Support</a><a class="b" href="https://apify.com/dtkfoundry/keyword-search-volume">Try it free</a></nav></div></header>
 <main>
-  <section class="section" id="tools">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Apify actors</span>
-        <h2>Structured data from the web, on demand</h2>
-        <p>Run them in Apify Console, on a schedule, or from your own code through the Apify API.</p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="https://apify.com/dtkfoundry/ai-page-extractor">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4V2M15 10V8M11 6h2M17 6h2M5 21l11-11M18 13v2M18 19v2M16 17h-2M22 17h-2"/></svg></span>
-          <h3>Extract Data from Website with AI</h3>
-          <p>Describe what you want in plain English and get it back as structured data from any list of pages.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/bank-statement-converter">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
-          <h3>Bank Statement to CSV/Excel</h3>
-          <p>PDF bank statements to clean, normalized transactions, ready for a spreadsheet or your books.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/google-ads-transparency">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a3 3 0 0 1 0 6M18 6a7 7 0 0 1 0 12"/></svg></span>
-          <h3>PPC Competitor Ads</h3>
-          <p>Every ad a competitor runs on Google Search, YouTube, Maps, Play and Shopping, from Google's Ads Transparency Center.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/ats-jobs">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg></span>
-          <h3>Careers Page Scraper</h3>
-          <p>Every open job from a company's Workday, Greenhouse, Lever or Ashby career site, in one format.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/company-website-finder">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-          <h3>Company Website Finder</h3>
-          <p>Company names to official websites and domains, with a confidence score, logo and email provider.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/keyword-autocomplete">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6"/></svg></span>
-          <h3>Keyword Autocomplete Scraper</h3>
-          <p>Keyword ideas from Google, YouTube, Bing and DuckDuckGo autocomplete, each expanded a to z.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/keyword-search-volume">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span>
-          <h3>Keyword Search Volume</h3>
-          <p>Google search volume, CPC, keyword difficulty and trends for up to 10,000 keywords.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-        <a class="tile" href="https://apify.com/dtkfoundry/video-frame-extractor">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span>
-          <h3>Extract Frames from Video</h3>
-          <p>Stills from video links every N seconds or at exact times, as JPG, PNG or WebP.</p>
-          <span class="more">View on Apify →</span>
-        </a>
-      </div>
-      <p><a class="text-link" href="google-search-volume-without-google-ads.html">Guide: how to get Google search volume without a Google Ads account →</a></p>
-    </div>
-  </section>
 
-  <section class="section" id="templates">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Spreadsheet templates</span>
-        <h2>Spreadsheets for your money and your business</h2>
-        <p>Sold as digital downloads in our Etsy shop.</p>
-      </div>
-      <div class="feature">
-        <div>
-          <h3>2027 budget and debt planners, plus small-business templates</h3>
-          <p>Plan your money for 2027 with a budget planner, a bill calendar, a debt payoff planner or a savings goals
-          tracker. Buy one, or get all four in a bundle. The shop also has trackers for resellers and Etsy sellers, and
-          templates for people who run a small service business on their own, such as a loan signing agent, a pet
-          sitter or a home baker.</p>
-        </div>
-        <div>
-          <ul>
-            <li>Works in Excel and free in Google Sheets</li>
-            <li>Type your numbers in the yellow cells; the sheet works out the rest</li>
-            <li>38 listings, from $4.99</li>
-          </ul>
-          <div class="actions">
-            <a class="btn btn-solid" href="https://www.etsy.com/shop/DTKFoundry">Visit the Etsy shop</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="hero"><div class="w"><div><h1>Search volume, job and ad data for AI and code</h1><p class="lead">DTK Foundry makes 11 pay-per-use data tools on Apify. Run them from Claude, n8n or your own code.</p>
+<div class="row"><a class="b" href="https://apify.com/dtkfoundry/keyword-search-volume">Try search volume free</a><a class="lk" href="#connect">Connect to Claude</a></div><p class="fine">$4 per 1,000 keywords with data, plus a run fee. Apify's Free plan includes $5 of use a month, no card needed.</p></div>
+<div class="sheet"><div class="in" data-tabs><div role="tablist" aria-label="Real requests and results"><button role="tab" id="t1" aria-controls="p1" aria-selected="true">Search volume</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Jobs</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Ads</button></div>
+<div class="pane" role="tabpanel" id="p1" aria-labelledby="t1"><p class="lab">Request <code>dtkfoundry/keyword-search-volume</code></p><pre>{&quot;mode&quot;: &quot;ideas&quot;, &quot;country&quot;: &quot;de&quot;,
+ &quot;keywords&quot;: [&quot;laufschuhe&quot;, &quot;kfz versicherung&quot;],
+ &quot;maxResultsPerSeed&quot;: 30}</pre><p class="lab">One of the results <code>kfz versicherung vergleich</code></p><ul class="bars" aria-label="Google searches a month in Germany, October 2025 to September 2026"><li><b>165k</b><i style="height:44.8%"></i><span>Oct</span></li><li class=hi><b>368k</b><i style="height:100.0%"></i><span>Nov</span></li><li><b>91k</b><i style="height:24.6%"></i><span>Dec</span></li><li><b>74k</b><i style="height:20.1%"></i><span>Jan</span></li><li><b>61k</b><i style="height:16.4%"></i><span>Feb</span></li><li><b>61k</b><i style="height:16.4%"></i><span>Mar</span></li><li><b>61k</b><i style="height:16.4%"></i><span>Apr</span></li><li><b>50k</b><i style="height:13.5%"></i><span>May</span></li><li><b>50k</b><i style="height:13.5%"></i><span>Jun</span></li><li><b>50k</b><i style="height:13.5%"></i><span>Jul</span></li><li><b>61k</b><i style="height:16.4%"></i><span>Aug</span></li><li><b>74k</b><i style="height:20.1%"></i><span>Sep</span></li></ul><p class="note">Germans comparing car insurance: Google searches a month, October 2025 to September 2026. Our own test run, October 2026.</p></div>
+<div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden><p class="lab">Tool <code>dtkfoundry/ats-jobs</code></p><p class="lab">One of the results, some fields left out</p><pre>{
+  &quot;company&quot;: &quot;openai&quot;,
+  &quot;title&quot;: &quot;Enterprise Security Engineer,
+            Vulnerability Management&quot;,
+  &quot;location&quot;: &quot;San Francisco&quot;,
+  &quot;workplaceType&quot;: &quot;hybrid&quot;,
+  &quot;postedAt&quot;: &quot;2026-10-15&quot;,
+  &quot;salary&quot;: {&quot;min&quot;: 347000, &quot;max&quot;: 445000,
+             &quot;currency&quot;: &quot;USD&quot;}
+}</pre><p class="note">Our own test run, October 22, 2026. The job may be closed now.</p></div>
+<div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden><p class="lab">Tool <code>dtkfoundry/google-ads-transparency</code></p><p class="lab">One of the results, some fields left out</p><pre>{
+  &quot;searchedFor&quot;: &quot;nike.com&quot;,
+  &quot;region&quot;: &quot;DE&quot;,
+  &quot;estimatedAdsMin&quot;: 2000,
+  &quot;estimatedAdsMax&quot;: 3000,
+  &quot;advertiserName&quot;: &quot;Nike Retail BV&quot;,
+  &quot;format&quot;: &quot;text&quot;,
+  &quot;firstShown&quot;: &quot;2021-10-25&quot;,
+  &quot;lastShown&quot;: &quot;2026-10-20&quot;
+}</pre><p class="note">Our own test run, October 20, 2026.</p></div></div></div></div></div>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="cta">
-        <h2>Need a tool that isn't here?</h2>
-        <p>Tell us what data you're after. We read every message and reply within two business days.</p>
-        <a class="btn btn-primary" href="support.html">Get in touch</a>
-      </div>
-    </div>
-  </section>
+<section><div class="w"><h2>What we tested, and what came back</h2><p class="sub">Four of the tools have had a test of 200 runs or more. This is each test, with its misses counted.</p><table><thead>
+<tr><th>Tool</th><th>Test</th><th>Result</th></tr></thead><tbody>
+
+<tr><td>Search volume</td><td>7,667 keywords in 15 countries that Google Ads also had a number for, October 2026</td><td>96.8% exactly the same</td></tr>
+<tr><td>Competitor ads</td><td>200 searches across brands, websites and countries</td><td>200 answered, median 2.6 seconds</td></tr>
+<tr><td>Careers pages</td><td>200 runs on Workday, Greenhouse, Lever and Ashby sites</td><td>198 answered, 6,899 jobs</td></tr>
+<tr><td>Video frames</td><td>200 extractions in all three modes</td><td>195 gave every frame asked for</td></tr></tbody></table></div></section>
+
+<section id="tools"><div class="w"><h2>11 tools for search, company and file data</h2><p class="sub">Each one opens on its Apify page, with its current price.</p><div class="lead3"><a class="big" href="https://apify.com/dtkfoundry/keyword-search-volume"><h3>Keyword Search Volume</h3><code class="id">dtkfoundry/keyword-search-volume</code><p>Google searches a month, cost per click, difficulty and trend. Up to 10,000 keywords a run, in 36 countries.</p><pre class="s">standing desk, US, October 2026
+135,000 searches a month, ad click $5.16</pre></a><a class="" href="https://apify.com/dtkfoundry/google-ads-transparency"><h3>Competitor Ads</h3><code class="id">dtkfoundry/google-ads-transparency</code><p>Ads a company runs on Google, from Google's Ads Transparency Center.</p><pre class="s">nike.com, Germany, October 2026
+2,000 to 3,000 ads</pre></a><a class="" href="https://apify.com/dtkfoundry/ats-jobs"><h3>Careers Page Jobs</h3><code class="id">dtkfoundry/ats-jobs</code><p>Open jobs from Workday, Greenhouse, Lever and Ashby career sites, in one format.</p><pre class="s">openai, October 2026
+$347K to $445K, San Francisco</pre></a></div>
+
+<p class="gr">Search and companies</p>
+<ul class="sm">
+<li><a href="https://apify.com/dtkfoundry/keyword-autocomplete"><strong>Keyword Autocomplete</strong><code class="id">keyword-autocomplete</code><span>Keyword ideas from Google, YouTube, Bing and DuckDuckGo.</span></a></li>
+<li><a href="https://apify.com/dtkfoundry/company-website-finder"><strong>Company Website Finder</strong><code class="id">company-website-finder</code><span>Company names to websites, with a confidence score.</span></a></li>
+<li><a href="https://apify.com/dtkfoundry/site-seo-audit"><strong>Site Audit and Broken Links</strong><code class="id">site-seo-audit</code><span>One row a page of your own site, with each issue and a fix.</span></a></li></ul>
+<p class="gr">Pages and files</p>
+<ul class="sm five">
+<li><a href="https://apify.com/dtkfoundry/ai-page-extractor"><strong>AI Web Extractor</strong><code class="id">ai-page-extractor</code><span>Say what you want from a page in plain English.</span></a></li>
+<li><a href="https://apify.com/dtkfoundry/document-to-markdown"><strong>Document to Markdown</strong><code class="id">document-to-markdown</code><span>PDF, Word, Excel, slides and scans to clean Markdown.</span></a></li>
+<li><a href="https://apify.com/dtkfoundry/receipt-invoice-extractor"><strong>Receipt and Invoice Extractor</strong><code class="id">receipt-invoice-extractor</code><span>Receipt photos and invoice PDFs to rows you can import.</span></a></li>
+<li><a href="https://apify.com/dtkfoundry/bank-statement-converter"><strong>Bank Statement to CSV</strong><code class="id">bank-statement-converter</code><span>PDF statements with selectable text. Scans do not work.</span></a></li>
+<li><a href="https://apify.com/dtkfoundry/video-frame-extractor"><strong>Frames from Video</strong><code class="id">video-frame-extractor</code><span>Stills every few seconds, or at exact times.</span></a></li></ul></div></section>
+
+<section class="con" id="connect"><div class="w"><div><h2>Use them from Claude, code or n8n</h2><p class="sub" style="margin:0">You need a free Apify account. Runs are billed to it. The Claude address holds seven of the 11 tools, the ones in the official MCP Registry.</p></div>
+<div class="sheet"><div class="in" data-tabs><div role="tablist" aria-label="Ways to connect"><button role="tab" id="c1" aria-controls="q1" aria-selected="true">Claude</button><button role="tab" id="c2" aria-controls="q2" aria-selected="false" tabindex="-1">HTTP</button><button role="tab" id="c3" aria-controls="q3" aria-selected="false" tabindex="-1">n8n</button></div>
+<div class="pane" role="tabpanel" id="q1" aria-labelledby="c1"><ol><li>In Claude's settings, add a custom connector with this address.</li><li>Sign in with your Apify account.</li><li>Ask: "Get the US search volume for standing desk and office chair."</li></ol><pre class="wrap">https://mcp.apify.com?tools=dtkfoundry/ats-jobs,dtkfoundry/ai-page-extractor,dtkfoundry/bank-statement-converter,dtkfoundry/company-website-finder,dtkfoundry/google-ads-transparency,dtkfoundry/keyword-search-volume,dtkfoundry/video-frame-extractor</pre><button class="copy" type="button">Copy address</button></div>
+<div class="pane" role="tabpanel" id="q2" aria-labelledby="c2" hidden><p class="lab">Your token is in Apify Console, under Settings, API &amp; Integrations.</p><pre class="wrap">curl -X POST "https://api.apify.com/v2/acts/dtkfoundry~keyword-search-volume/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer YOUR_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"keywords": ["standing desk"], "country": "us"}'</pre><button class="copy" type="button">Copy request</button></div>
+<div class="pane" role="tabpanel" id="q3" aria-labelledby="c3" hidden><ol><li>Add the Apify node and connect your account.</li><li>Choose the action that runs an Actor, and pick <code>dtkfoundry/keyword-search-volume</code>.</li><li>Paste this as the input, with your own keywords.</li><li>Read the dataset items into your next step.</li></ol><pre>{&quot;keywords&quot;: [&quot;standing desk&quot;], &quot;country&quot;: &quot;us&quot;}</pre><button class="copy" type="button">Copy input</button></div></div></div></div></section>
+
+<section class="pr" id="pricing"><div class="w"><h2>Pay for what you use</h2><div><p class="p1">Search volume is $4 per 1,000 keywords with data, plus a run fee.</p><p>Keywords with no data add no per-keyword charge. The optional live lookup costs extra. Current prices for every tool are on its Apify page. There is no subscription to us.</p></div></div></section>
+
+<section class="rows" id="guide"><div class="w"><div class="ln"><div><h3>Google search volume without a Google Ads account</h3><p>Four steps, what it costs, and what the numbers cannot tell you.</p></div><a class="lk" href="./google-search-volume-without-google-ads.html">Read the guide</a></div><div class="ln"><div><h3>Need data we don't cover?</h3><p>Tell us what you are after. We reply within two business days.</p></div><a class="lk" href="./support.html">Write to us</a></div></div></section>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="./"><img src="img/logo-mark.png" alt="" width="24" height="24">DTK Foundry</a>
-      <div>© 2026 DTK Foundry · Texas, United States</div>
-    </div>
-    <nav><a href="pricing.html">Pricing</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://www.etsy.com/shop/DTKFoundry">Etsy shop</a></nav>
-  </div>
-</footer>
+<footer><div class="w"><nav aria-label="Footer"><a href="./pricing.html">Pricing</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a><a href="https://apify.com/dtkfoundry">Apify profile</a><a href="https://github.com/dtkfoundry">GitHub</a></nav>
+<p>We also make budget and small-business spreadsheets, sold in our <a href="https://www.etsy.com/shop/DTKFoundry">Etsy shop</a>.</p>
+<p>© 2026 DTK Foundry, Texas, United States. Not affiliated with or endorsed by Google, Anthropic, Apify, n8n, OpenAI, Nike or any other company named here.</p></div></footer>
+<script>{
+for(const box of document.querySelectorAll('[data-tabs]')){const t=[...box.querySelectorAll('[role=tab]')];const go=i=>t.forEach((x,j)=>{x.setAttribute('aria-selected',i==j);x.tabIndex=i==j?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=i!=j});
+t.forEach((x,i)=>{x.onclick=()=>go(i);x.onkeydown=k=>{const d={ArrowRight:1,ArrowLeft:-1}[k.key];if(d){const n=(i+d+t.length)%t.length;go(n);t[n].focus()}}})}
+for(const b of document.querySelectorAll('.copy')){const l=b.textContent;b.onclick=()=>navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent=l,1500)},()=>{b.textContent='Select and copy it'})}
+}</script>
 </body>
 </html>
